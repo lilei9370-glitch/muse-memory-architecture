@@ -1,0 +1,81 @@
+{
+  "meta": {
+    "architecture_version": "V2",
+    "updated": "<YYYY-MM-DD>",
+    "note": "示例均为虚构；真实注册表不要进公开仓库"
+  },
+  "objects": {
+    "device.example-phone": {
+      "id": "device.example-phone",
+      "type": "device",
+      "name": "示例手机",
+      "aliases": [
+        "示例机"
+      ],
+      "lifecycle": "active",
+      "businesses": [
+        "biz.example-shop"
+      ],
+      "capabilities": [
+        "read-screen"
+      ],
+      "special": {
+        "lock": "<特殊解锁条件示例>"
+      },
+      "version": 1
+    },
+    "conn.example-ssh": {
+      "id": "conn.example-ssh",
+      "type": "connection",
+      "name": "示例SSH入口",
+      "aliases": [],
+      "lifecycle": "active",
+      "businesses": [],
+      "capabilities": [],
+      "special": {
+        "entry": "<固定入口命令示例，勿写真实地址>"
+      },
+      "version": 1
+    }
+  },
+  "businesses": {
+    "biz.example-shop": {
+      "id": "biz.example-shop",
+      "name": "示例小店",
+      "line_file": "lines/example-shop.md",
+      "skills": [
+        "<技能名>"
+      ],
+      "keywords": [
+        "示例小店",
+        "上架"
+      ],
+      "version": 1
+    }
+  },
+  "facts": {
+    "fact.example-price": {
+      "id": "fact.example-price",
+      "key": "example_price",
+      "value": "<示例值>",
+      "version": 1,
+      "source": "<用户原话/日期>",
+      "effective": "<YYYY-MM-DD>"
+    }
+  },
+  "gates": {
+    "gate.example-publish": {
+      "id": "gate.example-publish",
+      "name": "示例发布校验",
+      "applies_to": [
+        "biz.example-shop"
+      ],
+      "checks": [
+        "价格",
+        "禁词",
+        "联系方式"
+      ]
+    }
+  },
+  "pending": []
+}
